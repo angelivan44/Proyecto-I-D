@@ -1,12 +1,27 @@
 {
   "semillas": [11, 22, 33, 44, 55, 66, 77, 88, 99, 110],
   "escenarios": 1000,
-  "h1": {"escenarios": [3, 10, 100, 1000, 10000, 100000, 1000000, 10000000], "repeticiones": 5, "umbral_error": 1e-12},
-  "h2": {"tamanos": [[3, 2], [4, 3], [4, 4], [5, 4], [10, 4], [20, 4]], "barridos": 300, "cadenas": 256, "temperaturas": 8,
-         "reinicios_secuencial": 512},
-  "h3": {"tamanos": [[3, 2], [4, 3], [4, 4], [5, 4]], "profundidad": 2, "presupuesto": 150, "epsilon": 0.25, "disparos": 1024,
-         "etapa1": {"barridos": 1, "cadenas": 1, "temperaturas": 4},
-         "epsilons": [0.05, 0.1, 0.25, 0.4], "ruido": {"e1": 0.001, "e2": 0.01}},
-  "h4": {"tamano": [4, 4], "barridos": 20, "cadenas": 8, "temperaturas": 8, "profundidad": 2, "presupuesto": 150,
-         "epsilon": 0.25, "disparos": 1024, "m_max_mb": 8192, "tau_max_s": 60}
+  "h1": {
+    "escenarios": [3, 10, 100, 1000, 10000, 100000, 1000000, 10000000],
+    "repeticiones": 5,
+    "umbral_error": 1e-12
+  },
+  "h2": {
+    "tamanos": [[3, 2], [4, 3], [4, 4], [5, 4], [10, 4], [20, 4]],
+    "barridos": 300, "cadenas": 256, "temperaturas": 8,
+    "reinicios_secuencial": 512
+  },
+  "h3": {
+    "tamanos": [[3, 2], [4, 3], [4, 4], [5, 4]],
+    "profundidad": 2, "presupuesto": 150, "epsilon": 0.25, "disparos": 1024,
+    "etapa1": {"barridos": 1, "cadenas": 1, "temperaturas": 4},
+    "epsilons": [0.05, 0.1, 0.25, 0.4],
+    "ruido": {"e1": 0.001, "e2": 0.01}
+  },
+  "h4": {
+    "tamano": [4, 4],
+    "barridos": 20, "cadenas": 8, "temperaturas": 8,
+    "profundidad": 2, "presupuesto": 150, "epsilon": 0.25, "disparos": 1024,
+    "m_max_mb": 8192, "tau_max_s": 60
+  }
 }

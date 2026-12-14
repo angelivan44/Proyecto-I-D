@@ -44,7 +44,7 @@ reproducibles con las mismas semillas; los tiempos dependen del equipo.
 
 | Hipótesis | Resultado |
 |---|---|
-| H1. La compresión es exacta y el tamaño no depende de S | **Validada.** Error relativo ≤ 2,2 × 10⁻¹⁵ con S de 3 a 10⁷; siempre n qubits |
+| H1. La compresión es exacta y el tamaño no depende de S | **Validada.** Error relativo ≤ 1,8 × 10⁻¹⁵ con S de 3 a 10⁷; siempre n qubits |
 | H2. El recocido paralelo en GPU alcanza el óptimo y reduce el TTS | **Parcial.** Óptimo en el 100 % de las instancias hasta n = 40 y en el 50 % con n = 80; menor TTS que el secuencial solo desde n = 16 |
 | H3. WS-QAOA supera a QAOA en frío y a la GPU sola | **Rechazada** en n ≤ 20: diferencia no significativa (Wilcoxon, p ≥ 0,13) y la GPU sola gana con el mismo presupuesto |
 | H4. El pipeline nunca es peor que la GPU y cumple las restricciones | **Validada** (10 de 10 semillas; 0,9 s y 419 MB con n = 16) |
