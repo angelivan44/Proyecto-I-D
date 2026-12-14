@@ -1,0 +1,726 @@
+{
+  "entorno": {
+    "python": "3.13.11",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "sistema": "Darwin 27.2.0",
+    "maquina": "arm64",
+    "procesador": "arm",
+    "gpu_mps": true,
+    "cuda": false
+  },
+  "config": {
+    "tamano": [
+      4,
+      4
+    ],
+    "barridos": 20,
+    "cadenas": 8,
+    "temperaturas": 8,
+    "profundidad": 2,
+    "presupuesto": 150,
+    "epsilon": 0.25,
+    "disparos": 1024,
+    "m_max_mb": 8192,
+    "tau_max_s": 60
+  },
+  "configuraciones": {
+    "techo_pd": {
+      "nombre": "1a. Techo: programación dinámica exacta",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 2871.329220207521,
+          "optimo": 2871.329220207521,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00020583299919962883
+        },
+        {
+          "semilla": 22,
+          "valor": 4450.648149140274,
+          "optimo": 4450.648149140274,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00020554100046865642
+        },
+        {
+          "semilla": 33,
+          "valor": 6144.009203322465,
+          "optimo": 6144.009203322465,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00021704200116801076
+        },
+        {
+          "semilla": 44,
+          "valor": 4065.7829491931843,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00023408299966831692
+        },
+        {
+          "semilla": 55,
+          "valor": 7186.12231042693,
+          "optimo": 7186.12231042693,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00023883299945737235
+        },
+        {
+          "semilla": 66,
+          "valor": 6036.663925650952,
+          "optimo": 6036.663925650952,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00024074999964796007
+        },
+        {
+          "semilla": 77,
+          "valor": 5272.255756142447,
+          "optimo": 5272.255756142447,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00021837500025867485
+        },
+        {
+          "semilla": 88,
+          "valor": 6478.255655921836,
+          "optimo": 6478.255655921836,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00021987500076647848
+        },
+        {
+          "semilla": 99,
+          "valor": 9094.552563341917,
+          "optimo": 9094.552563341917,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00022179199731908739
+        },
+        {
+          "semilla": 110,
+          "valor": 7489.4490304793435,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.00022066699966671877
+        }
+      ],
+      "brecha": {
+        "media": 0.0,
+        "desv": 0.0,
+        "mediana": 0.0,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 1.0,
+      "p_optimo_qaoa": null,
+      "segundos": {
+        "media": 0.0002222790997620905,
+        "desv": 1.227672144292153e-05,
+        "mediana": 0.00022027100021659862,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 228.046875,
+      "memoria_gpu_mb": 0.453125,
+      "cumple": true
+    },
+    "techo_fuerza_bruta": {
+      "nombre": "1b. Techo: fuerza bruta",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 2871.329220207521,
+          "optimo": 2871.329220207521,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019956207997893216
+        },
+        {
+          "semilla": 22,
+          "valor": 4450.648149140281,
+          "optimo": 4450.648149140274,
+          "brecha": 1.6348085425689994e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019029707997106016
+        },
+        {
+          "semilla": 33,
+          "valor": 6144.009203322457,
+          "optimo": 6144.009203322465,
+          "brecha": -1.1842361190228757e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019060292001086054
+        },
+        {
+          "semilla": 44,
+          "valor": 4065.7829491931843,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019204332998924656
+        },
+        {
+          "semilla": 55,
+          "valor": 7186.12231042693,
+          "optimo": 7186.12231042693,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.018991208999068476
+        },
+        {
+          "semilla": 66,
+          "valor": 6036.663925650952,
+          "optimo": 6036.663925650952,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01864716699856217
+        },
+        {
+          "semilla": 77,
+          "valor": 5272.255756142455,
+          "optimo": 5272.255756142447,
+          "brecha": 1.380046407215083e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01870391700140317
+        },
+        {
+          "semilla": 88,
+          "valor": 6478.255655921828,
+          "optimo": 6478.255655921836,
+          "brecha": -1.1231353007089807e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.018585791996883927
+        },
+        {
+          "semilla": 99,
+          "valor": 9094.552563341917,
+          "optimo": 9094.552563341917,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01873116600108915
+        },
+        {
+          "semilla": 110,
+          "valor": 7489.4490304793435,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019489541002258193
+        }
+      ],
+      "brecha": {
+        "media": 7.07483530052226e-17,
+        "desv": 8.93863142127805e-16,
+        "mediana": 0.0,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 1.0,
+      "p_optimo_qaoa": null,
+      "segundos": {
+        "media": 0.019039933299427502,
+        "desv": 0.0004269244857123379,
+        "mediana": 0.019010458498087246,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 244.703125,
+      "memoria_gpu_mb": 0.453125,
+      "cumple": true
+    },
+    "sota_recocido_secuencial": {
+      "nombre": "2. Línea base: recocido simulado secuencial (CPU)",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 2871.329220207521,
+          "optimo": 2871.329220207521,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01923750000059954
+        },
+        {
+          "semilla": 22,
+          "valor": 4450.648149140281,
+          "optimo": 4450.648149140274,
+          "brecha": 1.6348085425689994e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.019014249999599997
+        },
+        {
+          "semilla": 33,
+          "valor": 6144.009203322457,
+          "optimo": 6144.009203322465,
+          "brecha": -1.1842361190228757e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01830175000213785
+        },
+        {
+          "semilla": 44,
+          "valor": 4065.7829491931843,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01845099999991362
+        },
+        {
+          "semilla": 55,
+          "valor": 7186.12231042693,
+          "optimo": 7186.12231042693,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.018270207998284604
+        },
+        {
+          "semilla": 66,
+          "valor": 6036.663925650952,
+          "optimo": 6036.663925650952,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.018651125003088964
+        },
+        {
+          "semilla": 77,
+          "valor": 5273.85371985261,
+          "optimo": 5272.255756142447,
+          "brecha": 0.00030308918688191883,
+          "exito": false,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01865262499995879
+        },
+        {
+          "semilla": 88,
+          "valor": 6478.255655921828,
+          "optimo": 6478.255655921836,
+          "brecha": -1.1231353007089807e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.025613082998461323
+        },
+        {
+          "semilla": 99,
+          "valor": 9094.552563341917,
+          "optimo": 9094.552563341917,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.01862141699893982
+        },
+        {
+          "semilla": 110,
+          "valor": 7489.4490304793435,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.018264166999870213
+        }
+      ],
+      "brecha": {
+        "media": 3.030891868812463e-05,
+        "desv": 9.584521647155272e-05,
+        "mediana": 0.0,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 0.9,
+      "p_optimo_qaoa": null,
+      "segundos": {
+        "media": 0.01930771250008547,
+        "desv": 0.0022383355696810672,
+        "mediana": 0.018636271001014393,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 227.125,
+      "memoria_gpu_mb": 0.453125,
+      "cumple": true
+    },
+    "solo_a_gpu": {
+      "nombre": "3. Ablación: solo A (recocido paralelo en GPU)",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 2871.329220207521,
+          "optimo": 2871.329220207521,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.20317641600195202
+        },
+        {
+          "semilla": 22,
+          "valor": 4450.648149140281,
+          "optimo": 4450.648149140274,
+          "brecha": 1.6348085425689994e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.04116841699942597
+        },
+        {
+          "semilla": 33,
+          "valor": 6144.009203322457,
+          "optimo": 6144.009203322465,
+          "brecha": -1.1842361190228757e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.039794042000721674
+        },
+        {
+          "semilla": 44,
+          "valor": 4065.7829491931843,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.03850441599934129
+        },
+        {
+          "semilla": 55,
+          "valor": 7186.12231042693,
+          "optimo": 7186.12231042693,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.03849279200221645
+        },
+        {
+          "semilla": 66,
+          "valor": 6036.663925650952,
+          "optimo": 6036.663925650952,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.03886629100088612
+        },
+        {
+          "semilla": 77,
+          "valor": 5272.255756142455,
+          "optimo": 5272.255756142447,
+          "brecha": 1.380046407215083e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.038098249999166
+        },
+        {
+          "semilla": 88,
+          "valor": 6478.255655921828,
+          "optimo": 6478.255655921836,
+          "brecha": -1.1231353007089807e-15,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.03853170799993677
+        },
+        {
+          "semilla": 99,
+          "valor": 9148.047324297222,
+          "optimo": 9094.552563341917,
+          "brecha": 0.005882066278986699,
+          "exito": false,
+          "p_optimo_qaoa": null,
+          "segundos": 0.038512333998369286
+        },
+        {
+          "semilla": 110,
+          "valor": 7489.4490304793435,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": null,
+          "segundos": 0.03826649999973597
+        }
+      ],
+      "brecha": {
+        "media": 0.0005882066278987407,
+        "desv": 0.0018600726789669134,
+        "mediana": 0.0,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 0.9,
+      "p_optimo_qaoa": null,
+      "segundos": {
+        "media": 0.055341116600175155,
+        "desv": 0.05195215343757834,
+        "mediana": 0.03852202099915303,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 380.015625,
+      "memoria_gpu_mb": 8.46875,
+      "cumple": true
+    },
+    "solo_b_qaoa_frio": {
+      "nombre": "4. Ablación: solo B (QAOA en frío)",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 3006.1223616751886,
+          "optimo": 2871.329220207521,
+          "brecha": 0.04694450936487379,
+          "exito": false,
+          "p_optimo_qaoa": 4.7455560738396036e-05,
+          "segundos": 0.8299227919997065
+        },
+        {
+          "semilla": 22,
+          "valor": 4481.814678172137,
+          "optimo": 4450.648149140274,
+          "brecha": 0.007002694436288728,
+          "exito": false,
+          "p_optimo_qaoa": 4.362424146751761e-05,
+          "segundos": 0.8235078329998942
+        },
+        {
+          "semilla": 33,
+          "valor": 6398.249677065971,
+          "optimo": 6144.009203322465,
+          "brecha": 0.04138022345507262,
+          "exito": false,
+          "p_optimo_qaoa": 4.549620404992343e-05,
+          "segundos": 0.8188675829987915
+        },
+        {
+          "semilla": 44,
+          "valor": 4234.768273949179,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.04156280029398236,
+          "exito": false,
+          "p_optimo_qaoa": 4.401340782993904e-05,
+          "segundos": 0.8275032080018718
+        },
+        {
+          "semilla": 55,
+          "valor": 7407.8423114827165,
+          "optimo": 7186.12231042693,
+          "brecha": 0.030853914180402228,
+          "exito": false,
+          "p_optimo_qaoa": 4.0785148302880274e-05,
+          "segundos": 0.8377808330005792
+        },
+        {
+          "semilla": 66,
+          "valor": 6169.723649793203,
+          "optimo": 6036.663925650952,
+          "brecha": 0.022041930076122773,
+          "exito": false,
+          "p_optimo_qaoa": 3.895286437190469e-05,
+          "segundos": 0.8208089159998053
+        },
+        {
+          "semilla": 77,
+          "valor": 5284.859828722132,
+          "optimo": 5272.255756142447,
+          "brecha": 0.0023906413426549606,
+          "exito": false,
+          "p_optimo_qaoa": 3.675024982604671e-05,
+          "segundos": 0.8175998330007133
+        },
+        {
+          "semilla": 88,
+          "valor": 6499.668224277768,
+          "optimo": 6478.255655921836,
+          "brecha": 0.003305298446559279,
+          "exito": false,
+          "p_optimo_qaoa": 3.716017534376732e-05,
+          "segundos": 0.815732333001506
+        },
+        {
+          "semilla": 99,
+          "valor": 9207.583997610054,
+          "optimo": 9094.552563341917,
+          "brecha": 0.012428476660164878,
+          "exito": false,
+          "p_optimo_qaoa": 3.956968243525622e-05,
+          "segundos": 0.8384262919971661
+        },
+        {
+          "semilla": 110,
+          "valor": 7715.070043156869,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.030125181673488946,
+          "exito": false,
+          "p_optimo_qaoa": 4.0953100182242946e-05,
+          "segundos": 0.830167000000074
+        }
+      ],
+      "brecha": {
+        "media": 0.023803566992961055,
+        "desv": 0.01680925804099049,
+        "mediana": 0.02608355587480586,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 0.0,
+      "p_optimo_qaoa": {
+        "media": 4.147606345478743e-05,
+        "desv": 3.5696340397133894e-06,
+        "mediana": 4.086912424256161e-05,
+        "n": 10,
+        "infinitos": 0
+      },
+      "segundos": {
+        "media": 0.8260316623000108,
+        "desv": 0.008084415510274551,
+        "mediana": 0.825505520500883,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 269.703125,
+      "memoria_gpu_mb": 0.453125,
+      "cumple": true
+    },
+    "completo": {
+      "nombre": "5. Prototipo completo (GPU -> WS-QAOA)",
+      "filas": [
+        {
+          "semilla": 11,
+          "valor": 2871.329220207521,
+          "optimo": 2871.329220207521,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": 0.023353468484556217,
+          "segundos": 0.9683347079990199
+        },
+        {
+          "semilla": 22,
+          "valor": 4450.648149140281,
+          "optimo": 4450.648149140274,
+          "brecha": 1.6348085425689994e-15,
+          "exito": true,
+          "p_optimo_qaoa": 0.019187782307824326,
+          "segundos": 0.881624624998949
+        },
+        {
+          "semilla": 33,
+          "valor": 6144.009203322457,
+          "optimo": 6144.009203322465,
+          "brecha": -1.1842361190228757e-15,
+          "exito": true,
+          "p_optimo_qaoa": 0.021099192033180666,
+          "segundos": 0.9575604170022416
+        },
+        {
+          "semilla": 44,
+          "valor": 4065.7829491931843,
+          "optimo": 4065.7829491931843,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": 0.021981131663775386,
+          "segundos": 0.908560750001925
+        },
+        {
+          "semilla": 55,
+          "valor": 7186.12231042693,
+          "optimo": 7186.12231042693,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": 0.019381386210472355,
+          "segundos": 0.8998495409978204
+        },
+        {
+          "semilla": 66,
+          "valor": 6036.663925650952,
+          "optimo": 6036.663925650952,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": 0.019474923882964314,
+          "segundos": 0.8706913749992964
+        },
+        {
+          "semilla": 77,
+          "valor": 5272.255756142455,
+          "optimo": 5272.255756142447,
+          "brecha": 1.380046407215083e-15,
+          "exito": true,
+          "p_optimo_qaoa": 0.01843690210819094,
+          "segundos": 0.8890118749986868
+        },
+        {
+          "semilla": 88,
+          "valor": 6478.255655921828,
+          "optimo": 6478.255655921836,
+          "brecha": -1.1231353007089807e-15,
+          "exito": true,
+          "p_optimo_qaoa": 0.019028863752859882,
+          "segundos": 0.8831876660005946
+        },
+        {
+          "semilla": 99,
+          "valor": 9133.06828047597,
+          "optimo": 9094.552563341917,
+          "brecha": 0.004235031560464274,
+          "exito": false,
+          "p_optimo_qaoa": 0.0007167742143947316,
+          "segundos": 0.8831700839982659
+        },
+        {
+          "semilla": 110,
+          "valor": 7489.4490304793435,
+          "optimo": 7489.4490304793435,
+          "brecha": 0.0,
+          "exito": true,
+          "p_optimo_qaoa": 0.01960650630035762,
+          "segundos": 0.8748438750008063
+        }
+      ],
+      "brecha": {
+        "media": 0.0004235031560464982,
+        "desv": 0.0013392345693763958,
+        "mediana": 0.0,
+        "n": 10,
+        "infinitos": 0
+      },
+      "exito": 0.9,
+      "p_optimo_qaoa": {
+        "media": 0.018226693095857643,
+        "desv": 0.006338899160107283,
+        "mediana": 0.019428155046718333,
+        "n": 10,
+        "infinitos": 0
+      },
+      "segundos": {
+        "media": 0.9016834915997606,
+        "desv": 0.03422786653954324,
+        "mediana": 0.8860997704996407,
+        "n": 10,
+        "infinitos": 0
+      },
+      "memoria_pico_mb": 418.515625,
+      "memoria_gpu_mb": 8.453125,
+      "cumple": true
+    }
+  },
+  "garantia_nunca_peor": true
+}

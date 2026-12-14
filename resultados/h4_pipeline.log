@@ -1,0 +1,8 @@
+2026-12-13 20:38:03 ablación con n = 16, 10 semillas; M_max = 8192 MB, tau_max = 60 s
+2026-12-13 20:38:04 1a. Techo: programación dinámica exacta              brecha 0.00e+00 ± 0.00e+00 | éxito 100 % | P* — | 0.000 ± 0.000 s | pico 228 MB | cumple
+2026-12-13 20:38:05 1b. Techo: fuerza bruta                              brecha 7.07e-17 ± 8.94e-16 | éxito 100 % | P* — | 0.019 ± 0.000 s | pico 245 MB | cumple
+2026-12-13 20:38:06 2. Línea base: recocido simulado secuencial (CPU)    brecha 3.03e-05 ± 9.58e-05 | éxito  90 % | P* — | 0.019 ± 0.002 s | pico 227 MB | cumple
+2026-12-13 20:38:07 3. Ablación: solo A (recocido paralelo en GPU)       brecha 5.88e-04 ± 1.86e-03 | éxito  90 % | P* — | 0.055 ± 0.052 s | pico 380 MB | cumple
+2026-12-13 20:38:16 4. Ablación: solo B (QAOA en frío)                   brecha 2.38e-02 ± 1.68e-02 | éxito   0 % | P* 0.0000 | 0.826 ± 0.008 s | pico 270 MB | cumple
+2026-12-13 20:38:26 5. Prototipo completo (GPU -> WS-QAOA)               brecha 4.24e-04 ± 1.34e-03 | éxito  90 % | P* 0.0182 | 0.902 ± 0.034 s | pico 419 MB | cumple
+2026-12-13 20:38:26 garantía f(x*) <= f(x_GPU) en las 10 semillas: se cumple

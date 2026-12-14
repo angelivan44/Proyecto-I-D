@@ -1,0 +1,9 @@
+2026-12-13 20:39:08 entorno: {"python": "3.13.11", "numpy": "2.5.5", "torch": "2.15.0", "sistema": "Darwin 27.2.0", "maquina": "arm64", "procesador": "arm", "gpu_mps": true, "cuda": false}
+2026-12-13 20:39:08 instancia: G=3, K=2, n=6 qubits; S=3 escenarios; semilla=1
+2026-12-13 20:39:08 momentos: E[R]=18.0000 MW, E[(D-R)^2]=6920.0000 MW^2
+2026-12-13 20:39:09 etapa 1 (GPU): 2300.00 $/h
+2026-12-13 20:39:09 etapa 2 (WS-QAOA): 2300.00 $/h; P(óptimo)=0.3474
+2026-12-13 20:39:09 despacho elegido (GPU): [60.0, 20.0, 0.0] MW, costo esperado 2300.00 $/h
+2026-12-13 20:39:09 óptimo exacto (programación dinámica): 2300.00 $/h; brecha 0.00e+00
+2026-12-13 20:39:09 tiempos (s): {"momentos_s": 2e-05, "construir_q_s": 4e-05, "etapa1_gpu_s": 0.04476, "etapa2_qaoa_sim_s": 0.07877}
+2026-12-13 20:39:09 memoria pico: 380 MB (proceso), 8 MB (GPU)

@@ -1,0 +1,53 @@
+2026-12-13 20:36:24 n=6  semilla=11  candidato subóptimo | frío P*=0.0506 r=0.884 | WS P*=0.1469 r=0.919 | pipeline ok | GPU sola ok
+2026-12-13 20:36:25 n=6  semilla=22  candidato óptimo | frío P*=0.1464 r=0.875 | WS P*=0.6213 r=0.961 | pipeline ok | GPU sola ok
+2026-12-13 20:36:25 n=6  semilla=33  candidato subóptimo | frío P*=0.0943 r=0.903 | WS P*=0.0537 r=0.939 | pipeline ok | GPU sola ok
+2026-12-13 20:36:25 n=6  semilla=44  candidato óptimo | frío P*=0.0611 r=0.882 | WS P*=0.5074 r=0.957 | pipeline ok | GPU sola ok
+2026-12-13 20:36:25 n=6  semilla=55  candidato subóptimo | frío P*=0.0393 r=0.921 | WS P*=0.0152 r=0.911 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 n=6  semilla=66  candidato subóptimo | frío P*=0.0996 r=0.870 | WS P*=0.0690 r=0.911 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 n=6  semilla=77  candidato subóptimo | frío P*=0.0336 r=0.945 | WS P*=0.0150 r=0.957 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 n=6  semilla=88  candidato subóptimo | frío P*=0.0370 r=0.960 | WS P*=0.0330 r=0.976 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 n=6  semilla=99  candidato óptimo | frío P*=0.0491 r=0.921 | WS P*=0.4123 r=0.964 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 n=6  semilla=110 candidato subóptimo | frío P*=0.0429 r=0.910 | WS P*=0.0145 r=0.932 | pipeline ok | GPU sola ok
+2026-12-13 20:36:26 == n=6: P* frío 0.0654 ± 0.0366 | WS 0.1888 ± 0.2328 | Wilcoxon p=0.5566 | éxito pipeline 100 % | GPU sola 100 %
+2026-12-13 20:36:27 n=12 semilla=11  candidato subóptimo | frío P*=0.0013 r=0.882 | WS P*=0.0002 r=0.932 | pipeline falla | GPU sola ok
+2026-12-13 20:36:28 n=12 semilla=22  candidato subóptimo | frío P*=0.0014 r=0.906 | WS P*=0.0002 r=0.919 | pipeline falla | GPU sola ok
+2026-12-13 20:36:29 n=12 semilla=33  candidato subóptimo | frío P*=0.0008 r=0.915 | WS P*=0.0028 r=0.955 | pipeline ok | GPU sola ok
+2026-12-13 20:36:30 n=12 semilla=44  candidato subóptimo | frío P*=0.0010 r=0.901 | WS P*=0.0002 r=0.898 | pipeline ok | GPU sola ok
+2026-12-13 20:36:31 n=12 semilla=55  candidato subóptimo | frío P*=0.0007 r=0.932 | WS P*=0.0003 r=0.947 | pipeline ok | GPU sola ok
+2026-12-13 20:36:32 n=12 semilla=66  candidato subóptimo | frío P*=0.0010 r=0.912 | WS P*=0.0010 r=0.936 | pipeline falla | GPU sola ok
+2026-12-13 20:36:33 n=12 semilla=77  candidato subóptimo | frío P*=0.0006 r=0.965 | WS P*=0.0001 r=0.968 | pipeline falla | GPU sola ok
+2026-12-13 20:36:34 n=12 semilla=88  candidato subóptimo | frío P*=0.0006 r=0.926 | WS P*=0.0001 r=0.950 | pipeline falla | GPU sola ok
+2026-12-13 20:36:35 n=12 semilla=99  candidato subóptimo | frío P*=0.0007 r=0.951 | WS P*=0.0009 r=0.965 | pipeline falla | GPU sola ok
+2026-12-13 20:36:36 n=12 semilla=110 candidato subóptimo | frío P*=0.0007 r=0.930 | WS P*=0.0004 r=0.938 | pipeline falla | GPU sola ok
+2026-12-13 20:36:36 == n=12: P* frío 0.0009 ± 0.0003 | WS 0.0006 ± 0.0008 | Wilcoxon p=0.1309 | éxito pipeline 30 % | GPU sola 100 %
+2026-12-13 20:36:38 n=16 semilla=11  candidato subóptimo | frío P*=0.0000 r=0.914 | WS P*=0.0000 r=0.932 | pipeline falla | GPU sola ok
+2026-12-13 20:36:40 n=16 semilla=22  candidato subóptimo | frío P*=0.0000 r=0.943 | WS P*=0.0000 r=0.951 | pipeline falla | GPU sola ok
+2026-12-13 20:36:41 n=16 semilla=33  candidato subóptimo | frío P*=0.0000 r=0.946 | WS P*=0.0024 r=0.969 | pipeline falla | GPU sola ok
+2026-12-13 20:36:43 n=16 semilla=44  candidato subóptimo | frío P*=0.0000 r=0.936 | WS P*=0.0000 r=0.949 | pipeline ok | GPU sola ok
+2026-12-13 20:36:45 n=16 semilla=55  candidato subóptimo | frío P*=0.0000 r=0.962 | WS P*=0.0000 r=0.965 | pipeline falla | GPU sola ok
+2026-12-13 20:36:46 n=16 semilla=66  candidato subóptimo | frío P*=0.0000 r=0.949 | WS P*=0.0001 r=0.954 | pipeline falla | GPU sola ok
+2026-12-13 20:36:48 n=16 semilla=77  candidato subóptimo | frío P*=0.0000 r=0.974 | WS P*=0.0000 r=0.978 | pipeline falla | GPU sola ok
+2026-12-13 20:36:50 n=16 semilla=88  candidato subóptimo | frío P*=0.0000 r=0.956 | WS P*=0.0001 r=0.959 | pipeline falla | GPU sola ok
+2026-12-13 20:36:52 n=16 semilla=99  candidato subóptimo | frío P*=0.0000 r=0.968 | WS P*=0.0000 r=0.974 | pipeline falla | GPU sola ok
+2026-12-13 20:36:53 n=16 semilla=110 candidato subóptimo | frío P*=0.0000 r=0.958 | WS P*=0.0000 r=0.965 | pipeline falla | GPU sola ok
+2026-12-13 20:36:53 == n=16: P* frío 0.0000 ± 0.0000 | WS 0.0003 ± 0.0008 | Wilcoxon p=1.0000 | éxito pipeline 10 % | GPU sola 100 %
+2026-12-13 20:36:58 n=20 semilla=11  candidato subóptimo | frío P*=0.0000 r=0.944 | WS P*=0.0000 r=0.964 | pipeline falla | GPU sola ok
+2026-12-13 20:37:04 n=20 semilla=22  candidato subóptimo | frío P*=0.0000 r=0.970 | WS P*=0.0000 r=0.972 | pipeline falla | GPU sola ok
+2026-12-13 20:37:09 n=20 semilla=33  candidato subóptimo | frío P*=0.0000 r=0.970 | WS P*=0.0000 r=0.971 | pipeline falla | GPU sola ok
+2026-12-13 20:37:14 n=20 semilla=44  candidato subóptimo | frío P*=0.0000 r=0.946 | WS P*=0.0000 r=0.949 | pipeline falla | GPU sola ok
+2026-12-13 20:37:19 n=20 semilla=55  candidato subóptimo | frío P*=0.0000 r=0.968 | WS P*=0.0001 r=0.977 | pipeline falla | GPU sola ok
+2026-12-13 20:37:24 n=20 semilla=66  candidato subóptimo | frío P*=0.0000 r=0.969 | WS P*=0.0000 r=0.973 | pipeline falla | GPU sola ok
+2026-12-13 20:37:29 n=20 semilla=77  candidato subóptimo | frío P*=0.0000 r=0.966 | WS P*=0.0000 r=0.963 | pipeline falla | GPU sola ok
+2026-12-13 20:37:34 n=20 semilla=88  candidato subóptimo | frío P*=0.0000 r=0.964 | WS P*=0.0000 r=0.968 | pipeline falla | GPU sola ok
+2026-12-13 20:37:39 n=20 semilla=99  candidato subóptimo | frío P*=0.0000 r=0.964 | WS P*=0.0000 r=0.975 | pipeline falla | GPU sola ok
+2026-12-13 20:37:44 n=20 semilla=110 candidato subóptimo | frío P*=0.0000 r=0.958 | WS P*=0.0000 r=0.967 | pipeline falla | GPU sola ok
+2026-12-13 20:37:44 == n=20: P* frío 0.0000 ± 0.0000 | WS 0.0000 ± 0.0000 | Wilcoxon p=0.4922 | éxito pipeline 0 % | GPU sola 100 %
+/Users/angel/Documents/personal/U de burros/proyecto I+D EF/mc-qubo/.venv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/angel/Documents/personal/U de burros/proyecto I+D EF/mc-qubo/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+2026-12-13 20:37:44 epsilon=0.05 (n=12): P* = 0.0000 ± 0.0000, éxito 0 %
+2026-12-13 20:37:44 epsilon=0.10 (n=12): P* = 0.0001 ± 0.0002, éxito 0 %
+2026-12-13 20:37:44 epsilon=0.25 (n=12): P* = 0.0006 ± 0.0008, éxito 30 %
+2026-12-13 20:37:44 epsilon=0.40 (n=12): P* = 0.0011 ± 0.0006, éxito 50 %
+2026-12-13 20:37:44 ruido (n=12, F=0.068): P* frío 0.00029, WS 0.00027

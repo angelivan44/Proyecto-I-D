@@ -1,0 +1,18 @@
+2026-12-13 20:26:21 PA1 (n = 6)        S=3        qubits=6  construir=0.023 ms  error=0.00e+00  extensiva=18 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=10       qubits=6  construir=0.020 ms  error=3.30e-16  extensiva=46 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=100      qubits=6  construir=0.019 ms  error=7.39e-16  extensiva=406 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=1000     qubits=6  construir=0.024 ms  error=1.37e-15  extensiva=4006 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=10000    qubits=6  construir=0.030 ms  error=1.32e-15  extensiva=40006 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=100000   qubits=6  construir=0.073 ms  error=1.57e-15  extensiva=400006 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=1000000  qubits=6  construir=0.527 ms  error=1.77e-15  extensiva=4000006 qubits  CUMPLE
+2026-12-13 20:26:21 PA1 (n = 6)        S=10000000 qubits=6  construir=6.168 ms  error=8.83e-16  extensiva=40000006 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=3        qubits=12  construir=0.021 ms  error=1.01e-15  extensiva=24 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=10       qubits=12  construir=0.019 ms  error=9.72e-16  extensiva=52 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=100      qubits=12  construir=0.019 ms  error=7.35e-16  extensiva=412 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=1000     qubits=12  construir=0.022 ms  error=7.86e-16  extensiva=4012 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=10000    qubits=12  construir=0.029 ms  error=4.58e-16  extensiva=40012 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=100000   qubits=12  construir=0.067 ms  error=1.09e-15  extensiva=400012 qubits  CUMPLE
+2026-12-13 20:26:21 sintético (n = 12) S=1000000  qubits=12  construir=0.532 ms  error=6.69e-16  extensiva=4000012 qubits  CUMPLE
+2026-12-13 20:26:23 sintético (n = 12) S=10000000 qubits=12  construir=6.173 ms  error=1.64e-15  extensiva=40000012 qubits  CUMPLE
+2026-12-13 20:26:23 pendiente log-log del tiempo frente a S (S >= 10^5): 0.96
+2026-12-13 20:26:23 H1 VALIDADA

@@ -1,0 +1,176 @@
+{
+  "entorno": {
+    "python": "3.13.11",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "sistema": "Darwin 27.2.0",
+    "maquina": "arm64",
+    "procesador": "arm",
+    "gpu_mps": true,
+    "cuda": false
+  },
+  "filas": [
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 3,
+      "qubits": 6,
+      "ms_mediana": 0.023167001927504316,
+      "error_relativo_max": 0.0,
+      "qubits_extensiva": 18,
+      "memoria_q_extensiva_bytes": 2592,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 10,
+      "qubits": 6,
+      "ms_mediana": 0.019707997125806287,
+      "error_relativo_max": 3.304017959970116e-16,
+      "qubits_extensiva": 46,
+      "memoria_q_extensiva_bytes": 16928,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 100,
+      "qubits": 6,
+      "ms_mediana": 0.01945799886016175,
+      "error_relativo_max": 7.38876394375418e-16,
+      "qubits_extensiva": 406,
+      "memoria_q_extensiva_bytes": 1318688,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 1000,
+      "qubits": 6,
+      "ms_mediana": 0.024290999135700986,
+      "error_relativo_max": 1.3715698612035988e-15,
+      "qubits_extensiva": 4006,
+      "memoria_q_extensiva_bytes": 128384288,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 10000,
+      "qubits": 6,
+      "ms_mediana": 0.030332997994264588,
+      "error_relativo_max": 1.3242800019940245e-15,
+      "qubits_extensiva": 40006,
+      "memoria_q_extensiva_bytes": 12803840288,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 100000,
+      "qubits": 6,
+      "ms_mediana": 0.07333399844355881,
+      "error_relativo_max": 1.5684715917272783e-15,
+      "qubits_extensiva": 400006,
+      "memoria_q_extensiva_bytes": 1280038400288,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 1000000,
+      "qubits": 6,
+      "ms_mediana": 0.5270000001473818,
+      "error_relativo_max": 1.7661228224292968e-15,
+      "qubits_extensiva": 4000006,
+      "memoria_q_extensiva_bytes": 128000384000288,
+      "cumple": true
+    },
+    {
+      "caso": "PA1 (n = 6)",
+      "S": 10000000,
+      "qubits": 6,
+      "ms_mediana": 6.167667001136579,
+      "error_relativo_max": 8.829947108456957e-16,
+      "qubits_extensiva": 40000006,
+      "memoria_q_extensiva_bytes": 12800003840000288,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 3,
+      "qubits": 12,
+      "ms_mediana": 0.020707997464342043,
+      "error_relativo_max": 1.0114114829155855e-15,
+      "qubits_extensiva": 24,
+      "memoria_q_extensiva_bytes": 4608,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 10,
+      "qubits": 12,
+      "ms_mediana": 0.018749997252598405,
+      "error_relativo_max": 9.71785829266881e-16,
+      "qubits_extensiva": 52,
+      "memoria_q_extensiva_bytes": 21632,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 100,
+      "qubits": 12,
+      "ms_mediana": 0.018500002624932677,
+      "error_relativo_max": 7.3537763736460885e-16,
+      "qubits_extensiva": 412,
+      "memoria_q_extensiva_bytes": 1357952,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 1000,
+      "qubits": 12,
+      "ms_mediana": 0.022333002561936155,
+      "error_relativo_max": 7.860136056065031e-16,
+      "qubits_extensiva": 4012,
+      "memoria_q_extensiva_bytes": 128769152,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 10000,
+      "qubits": 12,
+      "ms_mediana": 0.029082999390084296,
+      "error_relativo_max": 4.581606368840319e-16,
+      "qubits_extensiva": 40012,
+      "memoria_q_extensiva_bytes": 12807681152,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 100000,
+      "qubits": 12,
+      "ms_mediana": 0.06679199941572733,
+      "error_relativo_max": 1.0904169853919957e-15,
+      "qubits_extensiva": 400012,
+      "memoria_q_extensiva_bytes": 1280076801152,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 1000000,
+      "qubits": 12,
+      "ms_mediana": 0.5315000016707927,
+      "error_relativo_max": 6.690666868771025e-16,
+      "qubits_extensiva": 4000012,
+      "memoria_q_extensiva_bytes": 128000768001152,
+      "cumple": true
+    },
+    {
+      "caso": "sintético (n = 12)",
+      "S": 10000000,
+      "qubits": 12,
+      "ms_mediana": 6.172667002829257,
+      "error_relativo_max": 1.6353655897507852e-15,
+      "qubits_extensiva": 40000012,
+      "memoria_q_extensiva_bytes": 12800007680001152,
+      "cumple": true
+    }
+  ],
+  "pendiente_loglog": 0.962407776329379,
+  "validada": true
+}

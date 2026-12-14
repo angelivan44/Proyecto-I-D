@@ -1,0 +1,7 @@
+{
+  "semilla": 1,
+  "instancia": {"p_max": [60, 60, 30], "costo": [20, 35, 60], "k": 2, "demanda": 100, "penalizacion": 2},
+  "escenarios": {"mw": [0, 20, 40], "probabilidad": [0.3, 0.5, 0.2]},
+  "pipeline": {"barridos": 20, "cadenas": 8, "temperaturas": 8, "profundidad": 2, "presupuesto": 150,
+               "epsilon": 0.25, "disparos": 1024}
+}

@@ -1,0 +1,67 @@
+2026-12-13 20:26:23 dispositivo de la etapa 1: mps
+2026-12-13 20:26:25 n=6   semilla=11  PD=0.10 ms | GPU 0.44s p=1.000 TTS=0.00147s brecha=-1.8e-16 | CPU-par TTS=0.000887s | SEC p=1.000 TTS=0.00024s
+2026-12-13 20:26:27 n=6   semilla=22  PD=0.09 ms | GPU 0.40s p=1.000 TTS=0.00135s brecha=-8.5e-16 | CPU-par TTS=0.000877s | SEC p=1.000 TTS=0.000208s
+2026-12-13 20:26:29 n=6   semilla=33  PD=0.09 ms | GPU 0.43s p=1.000 TTS=0.00143s brecha=-1.4e-16 | CPU-par TTS=0.000867s | SEC p=1.000 TTS=0.000206s
+2026-12-13 20:26:31 n=6   semilla=44  PD=0.09 ms | GPU 0.41s p=1.000 TTS=0.00136s brecha=0.0e+00 | CPU-par TTS=0.000891s | SEC p=1.000 TTS=0.000252s
+2026-12-13 20:26:33 n=6   semilla=55  PD=0.09 ms | GPU 0.44s p=1.000 TTS=0.00146s brecha=0.0e+00 | CPU-par TTS=0.000845s | SEC p=0.998 TTS=0.000316s
+2026-12-13 20:26:34 n=6   semilla=66  PD=0.09 ms | GPU 0.43s p=1.000 TTS=0.00142s brecha=0.0e+00 | CPU-par TTS=0.000876s | SEC p=1.000 TTS=0.000211s
+2026-12-13 20:26:36 n=6   semilla=77  PD=0.08 ms | GPU 0.43s p=1.000 TTS=0.00143s brecha=0.0e+00 | CPU-par TTS=0.000856s | SEC p=1.000 TTS=0.000275s
+2026-12-13 20:26:38 n=6   semilla=88  PD=0.09 ms | GPU 0.44s p=1.000 TTS=0.00148s brecha=-5.4e-17 | CPU-par TTS=0.000858s | SEC p=1.000 TTS=0.000316s
+2026-12-13 20:26:40 n=6   semilla=99  PD=0.09 ms | GPU 0.44s p=1.000 TTS=0.00146s brecha=-9.4e-17 | CPU-par TTS=0.00086s | SEC p=1.000 TTS=0.000264s
+2026-12-13 20:26:42 n=6   semilla=110 PD=0.08 ms | GPU 0.44s p=1.000 TTS=0.00148s brecha=0.0e+00 | CPU-par TTS=0.000862s | SEC p=1.000 TTS=0.000244s
+2026-12-13 20:26:42 == n=6: éxito GPU 100 %, TTS GPU mediana 0.00144 s, TTS secuencial mediana 0.000248 s, PD 0.09 ms
+2026-12-13 20:26:44 n=12  semilla=11  PD=0.15 ms | GPU 0.72s p=1.000 TTS=0.0024s brecha=0.0e+00 | CPU-par TTS=0.00165s | SEC p=1.000 TTS=0.00125s
+2026-12-13 20:26:47 n=12  semilla=22  PD=0.14 ms | GPU 0.68s p=1.000 TTS=0.00227s brecha=-9.4e-16 | CPU-par TTS=0.00168s | SEC p=0.980 TTS=0.00182s
+2026-12-13 20:26:50 n=12  semilla=33  PD=0.14 ms | GPU 0.70s p=1.000 TTS=0.00235s brecha=0.0e+00 | CPU-par TTS=0.00166s | SEC p=1.000 TTS=0.00149s
+2026-12-13 20:26:53 n=12  semilla=44  PD=0.16 ms | GPU 0.70s p=1.000 TTS=0.00233s brecha=0.0e+00 | CPU-par TTS=0.00165s | SEC p=0.988 TTS=0.00175s
+2026-12-13 20:26:56 n=12  semilla=55  PD=0.15 ms | GPU 0.71s p=1.000 TTS=0.00236s brecha=1.1e-15 | CPU-par TTS=0.00166s | SEC p=0.955 TTS=0.00268s
+2026-12-13 20:26:59 n=12  semilla=66  PD=0.14 ms | GPU 0.70s p=1.000 TTS=0.00232s brecha=7.0e-16 | CPU-par TTS=0.00165s | SEC p=0.990 TTS=0.00176s
+2026-12-13 20:27:02 n=12  semilla=77  PD=0.14 ms | GPU 0.70s p=0.992 TTS=0.00234s brecha=-1.5e-15 | CPU-par TTS=0.0017s | SEC p=0.562 TTS=0.00525s
+2026-12-13 20:27:04 n=12  semilla=88  PD=0.15 ms | GPU 0.73s p=1.000 TTS=0.00244s brecha=0.0e+00 | CPU-par TTS=0.00166s | SEC p=0.893 TTS=0.00376s
+2026-12-13 20:27:07 n=12  semilla=99  PD=0.15 ms | GPU 0.72s p=1.000 TTS=0.00241s brecha=4.5e-16 | CPU-par TTS=0.00164s | SEC p=0.768 TTS=0.00569s
+2026-12-13 20:27:10 n=12  semilla=110 PD=0.14 ms | GPU 0.70s p=1.000 TTS=0.00235s brecha=0.0e+00 | CPU-par TTS=0.00166s | SEC p=0.895 TTS=0.00355s
+2026-12-13 20:27:10 == n=12: éxito GPU 100 %, TTS GPU mediana 0.00235 s, TTS secuencial mediana 0.00225 s, PD 0.15 ms
+2026-12-13 20:27:14 n=16  semilla=11  PD=0.24 ms | GPU 0.90s p=1.000 TTS=0.00896s brecha=0.0e+00 | CPU-par TTS=0.00709s | SEC p=0.967 TTS=0.00408s
+2026-12-13 20:27:18 n=16  semilla=22  PD=0.24 ms | GPU 0.91s p=1.000 TTS=0.00606s brecha=1.6e-15 | CPU-par TTS=0.00471s | SEC p=0.482 TTS=0.0163s
+2026-12-13 20:27:22 n=16  semilla=33  PD=1.96 ms | GPU 0.90s p=1.000 TTS=0.009s brecha=-1.2e-15 | CPU-par TTS=0.0071s | SEC p=0.652 TTS=0.0123s
+2026-12-13 20:27:25 n=16  semilla=44  PD=0.24 ms | GPU 0.92s p=1.000 TTS=0.00924s brecha=0.0e+00 | CPU-par TTS=0.00706s | SEC p=0.625 TTS=0.0124s
+2026-12-13 20:27:29 n=16  semilla=55  PD=0.26 ms | GPU 0.91s p=1.000 TTS=0.0104s brecha=0.0e+00 | CPU-par TTS=0.00804s | SEC p=0.424 TTS=0.0253s
+2026-12-13 20:27:33 n=16  semilla=66  PD=0.24 ms | GPU 0.90s p=1.000 TTS=0.00689s brecha=0.0e+00 | CPU-par TTS=0.00543s | SEC p=0.533 TTS=0.0175s
+2026-12-13 20:27:37 n=16  semilla=77  PD=0.24 ms | GPU 0.91s p=0.871 TTS=0.0277s brecha=1.4e-15 | CPU-par TTS=0.0217s | SEC p=0.154 TTS=0.0332s
+2026-12-13 20:27:40 n=16  semilla=88  PD=0.26 ms | GPU 0.89s p=0.836 TTS=0.0118s brecha=-1.1e-15 | CPU-par TTS=0.00948s | SEC p=0.328 TTS=0.0339s
+2026-12-13 20:27:44 n=16  semilla=99  PD=0.27 ms | GPU 0.98s p=0.996 TTS=0.0299s brecha=0.0e+00 | CPU-par TTS=0.0217s | SEC p=0.287 TTS=0.0324s
+2026-12-13 20:27:48 n=16  semilla=110 PD=0.25 ms | GPU 0.95s p=1.000 TTS=0.0126s brecha=0.0e+00 | CPU-par TTS=0.00961s | SEC p=0.480 TTS=0.0197s
+2026-12-13 20:27:48 == n=16: éxito GPU 100 %, TTS GPU mediana 0.0098 s, TTS secuencial mediana 0.0186 s, PD 0.42 ms
+2026-12-13 20:27:54 n=20  semilla=11  PD=0.31 ms | GPU 1.23s p=0.996 TTS=0.0374s brecha=3.9e-15 | CPU-par TTS=0.0381s | SEC p=0.393 TTS=0.0439s
+2026-12-13 20:27:59 n=20  semilla=22  PD=0.34 ms | GPU 1.15s p=0.961 TTS=0.0385s brecha=1.3e-15 | CPU-par TTS=0.0414s | SEC p=0.145 TTS=0.124s
+2026-12-13 20:28:05 n=20  semilla=33  PD=0.37 ms | GPU 1.18s p=0.957 TTS=0.0779s brecha=-1.8e-15 | CPU-par TTS=0.0826s | SEC p=0.174 TTS=0.101s
+2026-12-13 20:28:10 n=20  semilla=44  PD=0.32 ms | GPU 1.38s p=1.000 TTS=0.0138s brecha=0.0e+00 | CPU-par TTS=0.0124s | SEC p=0.590 TTS=0.0193s
+2026-12-13 20:28:16 n=20  semilla=55  PD=0.32 ms | GPU 1.25s p=0.988 TTS=0.0333s brecha=0.0e+00 | CPU-par TTS=0.0334s | SEC p=0.162 TTS=0.0995s
+2026-12-13 20:28:21 n=20  semilla=66  PD=0.34 ms | GPU 1.17s p=0.953 TTS=0.035s brecha=-1.7e-15 | CPU-par TTS=0.0373s | SEC p=0.148 TTS=0.116s
+2026-12-13 20:28:27 n=20  semilla=77  PD=0.33 ms | GPU 1.17s p=0.969 TTS=0.0477s brecha=0.0e+00 | CPU-par TTS=0.0508s | SEC p=0.178 TTS=0.105s
+2026-12-13 20:28:33 n=20  semilla=88  PD=0.32 ms | GPU 1.17s p=0.996 TTS=0.0266s brecha=-2.6e-15 | CPU-par TTS=0.0286s | SEC p=0.289 TTS=0.0518s
+2026-12-13 20:28:38 n=20  semilla=99  PD=0.34 ms | GPU 1.13s p=0.953 TTS=0.0716s brecha=1.5e-15 | CPU-par TTS=0.0792s | SEC p=0.199 TTS=0.0891s
+2026-12-13 20:28:44 n=20  semilla=110 PD=0.32 ms | GPU 1.17s p=1.000 TTS=0.0134s brecha=2.3e-15 | CPU-par TTS=0.0141s | SEC p=0.479 TTS=0.0265s
+2026-12-13 20:28:44 == n=20: éxito GPU 100 %, TTS GPU mediana 0.0362 s, TTS secuencial mediana 0.0943 s, PD 0.33 ms
+2026-12-13 20:28:55 n=40  semilla=11  PD=0.73 ms | GPU 3.11s p=0.879 TTS=0.228s brecha=0.0e+00 | CPU-par TTS=0.233s | SEC p=0.129 TTS=0.291s
+2026-12-13 20:29:06 n=40  semilla=22  PD=0.78 ms | GPU 3.12s p=0.797 TTS=0.297s brecha=-4.5e-15 | CPU-par TTS=0.3s | SEC p=0.104 TTS=0.397s
+2026-12-13 20:29:17 n=40  semilla=33  PD=0.85 ms | GPU 3.12s p=0.199 TTS=0.593s brecha=0.0e+00 | CPU-par TTS=0.6s | SEC p=0.012 TTS=3.7s
+2026-12-13 20:29:28 n=40  semilla=44  PD=0.75 ms | GPU 3.09s p=0.453 TTS=0.939s brecha=-3.4e-15 | CPU-par TTS=0.96s | SEC p=0.039 TTS=1.09s
+2026-12-13 20:29:39 n=40  semilla=55  PD=0.84 ms | GPU 3.11s p=0.500 TTS=0.508s brecha=-4.1e-15 | CPU-par TTS=0.517s | SEC p=0.031 TTS=1.32s
+2026-12-13 20:29:51 n=40  semilla=66  PD=0.81 ms | GPU 3.15s p=0.691 TTS=0.441s brecha=0.0e+00 | CPU-par TTS=0.442s | SEC p=0.092 TTS=0.436s
+2026-12-13 20:30:02 n=40  semilla=77  PD=0.81 ms | GPU 3.10s p=0.832 TTS=0.486s brecha=3.9e-15 | CPU-par TTS=0.497s | SEC p=0.090 TTS=0.464s
+2026-12-13 20:30:13 n=40  semilla=88  PD=0.89 ms | GPU 3.23s p=0.234 TTS=0.805s brecha=-1.3e-14 | CPU-par TTS=0.794s | SEC p=0.020 TTS=2.21s
+2026-12-13 20:30:24 n=40  semilla=99  PD=0.84 ms | GPU 3.06s p=0.141 TTS=1.57s brecha=6.7e-15 | CPU-par TTS=1.62s | SEC p=0.002 TTS=20.9s
+2026-12-13 20:30:36 n=40  semilla=110 PD=0.78 ms | GPU 3.10s p=0.832 TTS=0.506s brecha=5.6e-15 | CPU-par TTS=0.513s | SEC p=0.109 TTS=0.383s
+2026-12-13 20:30:36 == n=40: éxito GPU 100 %, TTS GPU mediana 0.507 s, TTS secuencial mediana 0.778 s, PD 0.81 ms
+2026-12-13 20:31:05 n=80  semilla=11  PD=2.06 ms | GPU 9.20s p=0.004 TTS=22.3s brecha=0.0e+00 | CPU-par TTS=22.1s | SEC p=0.000 TTS=infs
+2026-12-13 20:31:33 n=80  semilla=22  PD=1.90 ms | GPU 9.09s p=0.000 TTS=infs brecha=6.4e-04 | CPU-par TTS=infs | SEC p=0.000 TTS=infs
+2026-12-13 20:32:02 n=80  semilla=33  PD=2.34 ms | GPU 9.13s p=0.000 TTS=infs brecha=1.3e-04 | CPU-par TTS=infs | SEC p=0.000 TTS=infs
+2026-12-13 20:32:30 n=80  semilla=44  PD=2.11 ms | GPU 9.12s p=0.008 TTS=20.4s brecha=0.0e+00 | CPU-par TTS=40.9s | SEC p=0.000 TTS=infs
+2026-12-13 20:32:59 n=80  semilla=55  PD=2.19 ms | GPU 9.09s p=0.000 TTS=infs brecha=6.7e-04 | CPU-par TTS=infs | SEC p=0.000 TTS=infs
+2026-12-13 20:33:27 n=80  semilla=66  PD=2.40 ms | GPU 9.14s p=0.008 TTS=20.7s brecha=0.0e+00 | CPU-par TTS=20.6s | SEC p=0.000 TTS=infs
+2026-12-13 20:33:56 n=80  semilla=77  PD=2.29 ms | GPU 9.08s p=0.004 TTS=34.4s brecha=9.6e-15 | CPU-par TTS=34.5s | SEC p=0.000 TTS=infs
+2026-12-13 20:34:25 n=80  semilla=88  PD=2.24 ms | GPU 9.15s p=0.051 TTS=6.43s brecha=8.4e-15 | CPU-par TTS=6.63s | SEC p=0.002 TTS=44.4s
+2026-12-13 20:34:53 n=80  semilla=99  PD=2.30 ms | GPU 9.08s p=0.000 TTS=infs brecha=5.6e-04 | CPU-par TTS=infs | SEC p=0.000 TTS=infs
+2026-12-13 20:35:22 n=80  semilla=110 PD=2.01 ms | GPU 9.11s p=0.000 TTS=infs brecha=1.4e-03 | CPU-par TTS=infs | SEC p=0.000 TTS=infs
+2026-12-13 20:35:22 == n=80: éxito GPU 50 %, TTS GPU mediana inf s, TTS secuencial mediana inf s, PD 2.18 ms
